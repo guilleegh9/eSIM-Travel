@@ -108,7 +108,7 @@ const D=[
 const P=[
 {n:'Airalo',d:'Paquetes de datos por GB para elegir según tu consumo.',tags:['Por GB','Muchos destinos'],best:'Flexible',url:'#'},
 {n:'Holafly',d:'Planes de datos ilimitados por número de días.',tags:['Ilimitado','Por días'],best:'Sin límite de datos',url:'#'},
-{n:'Simbye',d:'Planes de datos para viajeros con activación por código QR.',tags:['Activación por QR','Viajeros'],best:'',url:'#'}];
+{n:'Simbye',d:'Planes de datos para viajeros con activación por código QR.',tags:['Activación por QR','Viajeros'],best:'',url:'https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173626'}];
 const G=[['Cómo instalar una eSIM paso a paso','Del código QR a la conexión, sin complicaciones.'],['¿Mi móvil es compatible con eSIM?','Comprueba si tu teléfono admite eSIM antes de comprar.'],['eSIM o SIM local: qué te conviene','Ventajas e inconvenientes según tu tipo de viaje.']];
 const $=s=>document.querySelector(s),app=$('#app');
 const arrow='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -127,7 +127,7 @@ inicio(){return `<div class="hero"><div class="wrap"><div><h1>Viaja conectado. E
 comparador(){return head('Comparador de eSIM','Los proveedores principales, con sus diferencias clave de un vistazo.','Comparador eSIM')+`<div class="wrap"><div class="tw card" style="padding:0"><table><thead><tr><th>Proveedor</th><th>Tipo de plan</th><th>Ideal para</th><th></th></tr></thead><tbody>
 <tr><td><b>Airalo</b></td><td>Paquetes por GB</td><td>Uso moderado y viajes cortos</td><td><a class="btn" href="#" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></td></tr>
 <tr><td><b>Holafly</b></td><td>Datos ilimitados por días</td><td>Quien consume muchos datos</td><td><a class="btn" href="#" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></td></tr>
-<tr><td><b>Simbye</b></td><td>Planes para viajeros</td><td>Activación rápida por QR</td><td><a class="btn" href="#" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></td></tr></tbody></table></div>${disc}</div>`},
+<tr><td><b>Simbye</b></td><td>Planes para viajeros</td><td>Activación rápida por QR</td><td><a class="btn" href="https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3173626" target="_blank" rel="sponsored nofollow noopener">Ver oferta</a></td></tr></tbody></table></div>${disc}</div>`},
 destinos(){return head('Destinos','Elige tu destino y compara las eSIM disponibles.','Destinos')+`<div class="wrap"><div class="grid">${D.map(destCard).join('')}</div></div>`},
 guias(){return head('Guías','Todo lo que necesitas saber antes de usar una eSIM.','Guías')+`<div class="wrap"><div class="grid">${G.map(g=>`<article class="card"><h3 style="font-size:20px">${g[0]}</h3><p style="color:var(--muted)">${g[1]}</p><span class="tag">Próximamente</span></article>`).join('')}</div></div>`},
 nosotros(){return head('Sobre nosotros','Una guía independiente para elegir eSIM sin perderte entre ofertas.','Sobre nosotros')+`<div class="wrap"><div class="card"><p>Rumbo eSIM compara planes de datos para viajeros para que elijas con claridad. Nos financiamos con enlaces de afiliado: si contratas a través de ellos podemos recibir una comisión, sin coste extra para ti.</p></div></div>`},
